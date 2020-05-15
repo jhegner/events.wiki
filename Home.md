@@ -1,1 +1,1 @@
-Welcome to the events wiki!
+Bem vindo as páginas Wiki do projeto. Vamos compartilhar algumas dicas importantes e úteis.
