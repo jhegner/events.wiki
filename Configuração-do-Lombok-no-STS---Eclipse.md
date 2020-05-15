@@ -4,5 +4,5 @@ Adicione o jar no diretorio do STS ou Eclipse
 
 Inclua no arquivo a configuração abaixo:
 
--vmargs
+-vmargs #<br />
 -javaagent:lombok.jar
